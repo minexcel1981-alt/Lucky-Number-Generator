@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Lucky Number Generator",
+  "description": "A cute mini-app to generate a lucky number within a specified range, with support for English and Vietnamese. Features special effects for certain numbers.",
+  "requestFramePermissions": []
+}
